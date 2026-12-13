@@ -5,4 +5,3 @@ export async function onRequest(context) {
     version: "1.0.0",
     time: new Date().toISOString(),
   });
-}
